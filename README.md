@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **NapCat 归档备份** — 上游仓库（NapCatJS/NapCatQQ）已删除。本仓库保留完整源码镜像（各子目录）与可用历史版本的 Release 产物（Shell/Framework/Desktop 安装包、Docker 镜像 tar、全量打包）。
+> **NapCat 归档备份** 
 > 其他备份索引：[XingYunStar/NapCatQQ](https://github.com/XingYunStar/NapCatQQ) · [XingYunStar/snowluma](https://github.com/XingYunStar/snowluma)
 
 # NapCatQQ 备份
