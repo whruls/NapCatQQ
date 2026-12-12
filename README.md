@@ -1,4 +1,10 @@
-<img src="https://napneko.github.io/assets/newnewlogo.png" width = "305" height = "411" alt="NapCat" align=right />
+> [!IMPORTANT]
+> **NapCat 归档备份** — 上游仓库（NapCatJS/NapCatQQ）已删除。本仓库保留完整源码镜像（各子目录）与可用历史版本的 Release 产物（Shell/Framework/Desktop 安装包、Docker 镜像 tar、全量打包）。
+> 其他备份索引：[XingYunStar/NapCatQQ](https://github.com/XingYunStar/NapCatQQ) · [XingYunStar/snowluma](https://github.com/XingYunStar/snowluma)
+
+# NapCatQQ 备份
+
+<img src="https://github.com/su2569/NapCat/blob/main/NapCatQQ/logo.png" width = "305" height = "411" alt="NapCat" align=right />
 <div align="center">
 
 # NapCat
@@ -74,6 +80,8 @@ _Modern protocol-side framework implemented based on NTQQ._
 ## Ending
 如果感兴趣可以自行Fork，不再提供除版本更新以外内容，直到失效，如果追求稳定性更推荐官方Bot，非常感谢一路陪伴。
 
+到这里告一段落。
+
 ## License
 
 本项目采用 混合协议 开源，因此使用本项目时，你需要注意以下几点：
@@ -83,3 +91,4 @@ _Modern protocol-side framework implemented based on NTQQ._
 2. 项目其余逻辑代码采用[本仓库开源许可](./LICENSE).
 
 **本仓库仅用于提高易用性，实现消息推送类功能，此外，禁止任何项目未经仓库主作者授权基于 NapCat 代码开发。使用请遵守当地法律法规，由此造成的问题由使用者和提供违规使用教程者负责。**
+
